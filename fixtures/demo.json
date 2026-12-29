@@ -1,0 +1,20 @@
+{
+  "record_id": "fixture_01",
+  "steps": [
+    {
+      "id": "schema",
+      "operation": "validate_record",
+      "attempts": [
+        {"status": "transient", "duration_ms": 100, "evidence": null},
+        {"status": "ok", "duration_ms": 200, "evidence": {"id":"e1","record_id":"fixture_01","operation":"validate_record","verified":true}}
+      ]
+    },
+    {
+      "id": "compare",
+      "operation": "compare_records",
+      "attempts": [
+        {"status": "ok", "duration_ms": 150, "evidence": {"id":"e2","record_id":"fixture_01","operation":"compare_records","verified":true}}
+      ]
+    }
+  ]
+}
